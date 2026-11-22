@@ -1,0 +1,9 @@
+let rate1=document.querySelector("#rating1");
+let rate2=document.querySelector("#rating2");
+let rate3=document.querySelector("#rating3");
+let rate4=document.querySelector("#rating4");
+let rate5=document.querySelector("#rating5");
+let rate6=document.querySelector("#rating6");
+let rate7=document.querySelector("#rating7");
+let rate8=document.querySelector("#rating8");
+let rate9=document.querySelector("#rating9");

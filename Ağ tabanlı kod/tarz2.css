@@ -1,9 +1,12 @@
 body {
     font-family: Arial, sans-serif;
     color: #1F2937;
-    background-color: #f3f4f6;
+    background-color: #d7e4fd;
 }
-
+:root{
+    --renk1:#98f5ff;
+    --renk2:#ecfbff;
+}
 h1, h2 {
     color: #0d51e3;
 }
@@ -14,4 +17,56 @@ a {
 
 a:hover {
     color: #93dd0a;
+}
+header{
+    background-color: #4aa3f6;
+    margin: 80px;
+}
+footer{
+    background-color: #5daffc;
+    margin: 80px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    vertical-align: middle;
+}
+tr:nth-child(odd){
+    background-color: var(--renk1);
+}
+tr:nth-child(even){
+   background-color: var(--renk2);
+}
+input[type="number"]{
+    width: 255px;
+    background-color:var(--renk1);
+}
+input[type="email"]{
+    width: 255px;
+    background-color: var(--renk1);
+}
+input[type="text"]{
+    width: 255px;
+    background-color: var(--renk2);
+}
+input[type="password"]{
+    width: 255px;
+    background-color: var(--renk2);
+}
+input[type="button"]{
+    background-color: var(--renk1);
+}
+@media (max-width: 600px){
+    header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    main{
+        margin: 12px;
+        padding: 16px;
+    }
+    footer{
+        margin:12px;
+        padding:16px;
+    }
 }

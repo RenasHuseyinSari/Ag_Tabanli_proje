@@ -21,3 +21,14 @@ a:hover {
 input[type="text"]{
     text-align: left;
 }
+header{
+    background-color: #4aa3f6;
+    margin: 80px;
+}
+footer{
+    background-color: #026ed3;
+    margin: 80px;
+}
+main{
+    margin: 30px;
+}
