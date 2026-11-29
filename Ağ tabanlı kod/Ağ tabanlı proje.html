@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Film rating sitesi Login</title>
     <link rel="stylesheet" href="tarz2.css">
+    <script src="javakod5.js" defer></script>
 </head>
 <body>
     <header>
@@ -16,32 +17,36 @@
             <table border="1">
                 <tr>
                     <td>Kulanıcı Adınız <br><br></td>
-                    <td><input type="text"></td>
+                    <td><input type="text" id="text1"></td>
                 </tr>
                 <tr>
                     <td>Emailiniz<br><br></td>
-                    <td><input type="email"></td>
+                    <td><input type="email" id="email1"></td>
                 </tr>
                 <tr>
                     <td>
                         Telefon numaramı vermek isterim<br><br>
                     </td>
                     <td>
-                        <input type="radio" name="seç">Evet
-                        <input type="radio" name="seç">Hayır
+                        <input type="radio" name="seç" id="Evet">Evet 
+                        <input type="radio" name="seç" id="Hayir">Hayır
                     </td>
                 </tr>
                 <tr>
                     <td>Telefon numarası<br><br></td>
-                    <td><input type="number"></td>
+                    <td><input type="number" id="say1"></td>
                 </tr>
                 <tr>
                     <td>Şifreniz<br><br></td>
-                    <td><input type="password"></td>
+                    <td><input type="password" id="password"></td>
+                </tr>
+                <tr>
+                    <td>Şifrenizi tekrar giriniz <br><br></td>
+                    <td><input type="password" id="password2" placeholder="Şifrenizi tekrar girin"></td>
                 </tr>
                 <tr>
                     <td><br><br></td>
-                    <td><input type="button" value="kaydet"></td>
+                    <td><input type="button" value="kaydet" id="button1"></td>
                 </tr>
                 <tr>
                     <td colspan="2"> Zamanınız için teşekkür ederiz<br><br></td>

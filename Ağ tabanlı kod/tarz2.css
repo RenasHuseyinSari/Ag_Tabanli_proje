@@ -53,8 +53,12 @@ input[type="password"]{
     width: 255px;
     background-color: var(--renk2);
 }
-input[type="button"]{
+input[type="password"]::placeholder{
+    width: 255px;
     background-color: var(--renk1);
+}
+input[type="button"]{
+    background-color: var(--renk2);
 }
 @media (max-width: 600px){
     header{
