@@ -1,34 +1,106 @@
 body {
     font-family: Arial, sans-serif;
-    color: #1F2937;
-    background-color: #d2e0f7;
+    background-color: #101827;
+    color: white;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
 }
-h1, h2 {
+h1{
+    color: #f5c451;
+}
+h2 {
     color: #0d51e3;
+}
+p {
+    text-align: center;
+    color: white;
+    margin: 30px;
+}
+.unlem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #253b5c;
+    color: #f5c451;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    width: 100%;
+    max-width: 550px;
+    margin-bottom: 10px;
+}
+.unlem img {
+    width: 130px;
+    height: 180px;
+    object-fit: contain;
+    border: 3px solid #e5b341;
+    border-radius: 10px;
+    background-color: #101827;
+    padding: 4px;
+    margin: 10px;
 }
 
 a {
-    color: #0cead0;
-}
-.unlem{
-    background-color: rgb(29, 219, 143);
-    color: black;
-
+    display: inline-block;
+    color: #f5c451;
+    background-color: #101827;
+    padding: 12px 18px;
+    margin: 8px;
+    border-radius: 8px;
+    font-weight: bold;
 }
 a:hover {
-    color: #d80580;
+    color: #ff5757;
 }
-input[type="text"]{
-    text-align: left;
+input[type="text"] {
+    width: 90%;
+    max-width: 450px;
+    height: 45px;
+    padding: 10px;
+    background-color: #101827;
+    color: white;
+    border: 1px solid #536782;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #9ca3af;
 }
 header{
-    background-color: #4aa3f6;
-    margin: 80px;
+    background-color: #253b5c;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #e5b341;
 }
-footer{
-    background-color: #026ed3;
-    margin: 80px;
+footer {
+    background-color: #253b5c;
+    padding: 25px;
+    text-align: center;
+    border-top: 3px solid #e5b341;
 }
 main{
     margin: 30px;
+}
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+        padding: 15px;
+    }
+    .unlem {
+        min-width: 0;
+        font-size: 17px;
+    }
+    input[type="text"] {
+        width: 100%;
+    }
+    a {
+        display: block;
+    }
+    .unlem img {
+        width: 100px;
+        height: 145px;
+    }
 }
