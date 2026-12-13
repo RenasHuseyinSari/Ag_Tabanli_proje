@@ -4,7 +4,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #101827;
-    color: #f5c451;;
+    color: #f5c451;
     margin: 0;
     padding: 0;
 }
@@ -23,14 +23,13 @@ form {
     padding: 25px;
     border-radius: 12px;
 }
-
 a {
     color: #f5c451;
     font-weight: bold;
 }
-
 a:hover {
     color: #ff5757;
+    cursor: pointer;
 }
 header{
     background-color: #253b5c;
@@ -106,6 +105,12 @@ input[type="button"]{
     border-radius: 8px;
     font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="button"]:hover{
+    background-color:  #101827;
+    color: #e5b341;
 }
 input[type="radio"] {
     accent-color: #e5b341;

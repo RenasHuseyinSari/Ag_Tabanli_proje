@@ -6,11 +6,9 @@ body {
     line-height: 1.7;
     margin: 0;
 }
-
 h1, h2 {
     color: #f5c451;
 }
-
 a {
     color: #f5c451;
     font-weight: bold;
@@ -29,10 +27,10 @@ p {
     padding: 6px 12px;
     border-radius: 6px;
     font-weight: bold;
-
 }
 a:hover {
     color: #ff5757;
+    cursor: pointer;
 }
 header{
     background-color: #253b5c;
@@ -56,6 +54,12 @@ input[type="button"]{
     border-radius: 8px;
     font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="button"]:hover{
+    background-color:  #101827;
+    color: #e5b341;
 }
 @media (max-width: 600px){
     header{
