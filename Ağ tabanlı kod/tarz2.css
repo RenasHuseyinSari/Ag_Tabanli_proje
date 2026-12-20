@@ -115,6 +115,7 @@ input[type="button"]:hover{
 input[type="radio"] {
     accent-color: #e5b341;
 }
+
 @media (max-width: 600px){
     header{
         flex-direction: column;

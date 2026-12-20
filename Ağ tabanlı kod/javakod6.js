@@ -9,3 +9,12 @@ button1.addEventListener("click",function(){
         button1.value="Merhaba!"
     }
 })
+function changeImage() {
+    const img = document.getElementById("myImage");
+
+    if (img.src.includes("cinema2.webp")) {
+        img.src = "cinema.jpg";
+    } else {
+        img.src = "cinema2.webp";
+    }
+}

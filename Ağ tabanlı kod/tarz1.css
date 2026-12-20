@@ -27,6 +27,7 @@ p {
     padding: 6px 12px;
     border-radius: 6px;
     font-weight: bold;
+    transition:0.3s;
 }
 a:hover {
     color: #ff5757;
@@ -40,7 +41,7 @@ header{
     border-bottom: 3px solid #e5b341;
 }
 footer{
-    background-color: #101827;
+    background-color: #253b5c;
     margin: 40px 0 0;
     padding: 25px;
     text-align: center;
@@ -58,6 +59,10 @@ input[type="button"]{
     transition: 0.3s;
 }
 input[type="button"]:hover{
+    background-color:  #101827;
+    color: #e5b341;
+}
+.unlem:hover{
     background-color:  #101827;
     color: #e5b341;
 }

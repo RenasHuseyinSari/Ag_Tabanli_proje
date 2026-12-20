@@ -7,9 +7,19 @@ const password=document.querySelector("#password");
 const password2=document.querySelector("#password2");
 const button=document.querySelector("#button1");
 let pass=0;
+let name1;
+let emailacc;
+let phone;
+let passwordOGG;
 button.addEventListener("click",function(){
-    if(pass==1){
+    if(pass==1 && name1==text1.value && emailacc==email.value){
         alert("hesap zaten kaydedildi");
+    }
+    else if(pass==1 && emailacc==email.value){
+        alert("bu email için bir hesap var");
+    }
+    else if(pass==1 && name1==text1.value){
+        alert("kulanıcı adı zaten kullanımda");
     }
     else if(text1.value==""){
         alert("kulanıcı adı girin");
@@ -39,5 +49,11 @@ button.addEventListener("click",function(){
         alert("sıkıntısız kaydedildi");
         button.value="kaydedildi"
         pass=1;
+        name1=text1.value;
+        emailacc=email.value;
+        if(evet.checked==true){
+            phone=say1.value;
+        }
+        passwordOGG=password.value;
     }
 });
