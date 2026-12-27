@@ -124,3 +124,9 @@ button9.addEventListener("click",function(){
         pass9=rate9.value
     }
 });
+const temaBtn = document.querySelector("#temaBtn");
+temaBtn.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+    const isLight = document.body.classList.contains("light-mode");
+    temaBtn.value = isLight ? "Koyu Tema" : "Açık Tema";
+});

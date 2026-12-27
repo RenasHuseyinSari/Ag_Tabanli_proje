@@ -43,6 +43,10 @@ footer{
     text-align: center;
     border-top: 3px solid #e5b341;
 }
+footer img {
+    position: relative;
+    top: 15px;
+}
 table{
     width: 100%;
     border-collapse: collapse;
@@ -115,7 +119,54 @@ input[type="button"]:hover{
 input[type="radio"] {
     accent-color: #e5b341;
 }
+body.light-mode {
+    background-color: #f4f6f8;
+    color: #101827;
+}
+body.light-mode p,
+body.light-mode form {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
 
+body.light-mode td {
+    border-bottom-color: #cbd5e1;
+}
+
+body.light-mode td:first-child,
+body.light-mode td:last-child {
+    color: #1b365d;
+}
+
+body.light-mode input[type="number"],
+body.light-mode input[type="email"],
+body.light-mode input[type="text"],
+body.light-mode input[type="password"] {
+    background-color: #f8fafc;
+    color: #101827;
+    border-color: #94a3b8;
+}
+
+body.light-mode header,
+body.light-mode footer {
+    background-color: #dbe3ee;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode a {
+    color: #1b365d;
+}
+body.light-mode input {
+    background-color: #ffffff;
+    color: #101827;
+    border-color: #94a3b8;
+}
+body.light-mode input[type="button"] {
+    background-color:#fff9f9 ;
+    color: #101827;
+    border: 1px solid #000000d4;
+}
 @media (max-width: 600px){
     header{
         flex-direction: column;

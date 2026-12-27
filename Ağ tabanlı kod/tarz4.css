@@ -64,6 +64,18 @@ input {
     font-size: 16px;
     text-align: center;
 }
+header input[type="button"] {
+    width: auto;
+    background-color: #e5b341;
+    color: #101827;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
 input[type="button"]{
     cursor: pointer;
     transition: 0.3s;
@@ -84,6 +96,10 @@ a:hover{
 .unlem{
     background-color :var(--vurguarka) ;
     color: var(--vurgurenk);
+}
+footer img {
+    position: relative;
+    top: 15px;
 }
 main{
     width: 90%;
@@ -112,6 +128,51 @@ tr:nth-child(odd){
 }
 tr:nth-child(even){
     background-color: #ecfbff;
+}
+body.light-mode {
+    background-color: #f4f6f8;
+    color: #101827;
+}
+body.light-mode p {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+body.light-mode header,
+body.light-mode footer {
+    background-color: #dbe3ee;
+}
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode a {
+    color: #1b365d;
+}
+body.light-mode .film {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .film:hover {
+    border-color: #1b365d;
+}
+
+body.light-mode .film img {
+    background-color: #e2e8f0;
+}
+
+body.light-mode h3 {
+    color: #1b365d;
+}
+
+body.light-mode input {
+    background-color: #ffffff;
+    color: #101827;
+    border-color: #94a3b8;
+}
+body.light-mode header input[type="button"] {
+    background-color:#fff9f9 ;
+    color: #101827;
+    border: 1px solid #000000d4;
 }
 @media (max-width: 600px){
     header{

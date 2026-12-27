@@ -57,3 +57,9 @@ button.addEventListener("click",function(){
         passwordOGG=password.value;
     }
 });
+const temaBtn = document.querySelector("#temaBtn");
+temaBtn.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+    const isLight = document.body.classList.contains("light-mode");
+    temaBtn.value = isLight ? "Koyu Tema" : "Açık Tema";
+});

@@ -46,3 +46,9 @@ button3.addEventListener("click",function(){
         button3.value="kaydedildi";
     }
 });
+const temaBtn = document.querySelector("#temaBtn");
+temaBtn.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+    const isLight = document.body.classList.contains("light-mode");
+    temaBtn.value = isLight ? "Koyu Tema" : "Açık Tema";
+});
